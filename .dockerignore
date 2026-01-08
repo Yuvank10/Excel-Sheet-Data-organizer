@@ -1,0 +1,13 @@
+node_modules
+.vite
+frontend/node_modules
+backend/node_modules
+dist
+.git
+.gitignore
+Dockerfile
+npm-debug.log
+.env
+frontend/.env
+backend/.env
+backend/supabase/.env.local
