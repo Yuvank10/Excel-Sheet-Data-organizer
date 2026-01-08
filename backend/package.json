@@ -1,0 +1,14 @@
+{
+  "name": "messy-data-organizer-backend",
+  "version": "1.0.0",
+  "description": "Backend services for Messy Data Organizer using Supabase Edge Functions",
+  "type": "module",
+  "scripts": {
+    "serve": "supabase functions serve",
+    "deploy": "supabase functions deploy"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
